@@ -1,0 +1,51 @@
+import { ModelConfig } from './types';
+
+// ── Model Registry ─────────────────────────────────────
+
+export const MODEL_REGISTRY: Record<string, ModelConfig> = {
+    'qwen-3.6-27b': {
+        id: 'qwen-3.6-27b',
+        displayName: 'Qwen 3.6 27B',
+        endpoint: 'https://api.together.xyz/v1',
+        apiKeyConfigName: 'aiCoder.qwenApiKey',
+        modelId: 'Qwen/Qwen3.6-27B',
+        maxTokens: 8192,
+        contextWindow: 131072,
+        inputPricePer1M: 0.20,
+        outputPricePer1M: 0.50,
+        supportsVision: true,
+        supportsFIM: false,
+        authType: 'bearer',
+        cachingSupported: false,
+    },
+    'deepseek-v4-pro': {
+        id: 'deepseek-v4-pro',
+        displayName: 'DeepSeek V4 Pro',
+        endpoint: 'https://api.deepseek.com/v1',
+        apiKeyConfigName: 'aiCoder.deepseekApiKey',
+        modelId: 'deepseek-v4-pro',
+        maxTokens: 16384,
+        contextWindow: 1048576,
+        inputPricePer1M: 0.60,
+        outputPricePer1M: 1.50,
+        supportsVision: true,
+        supportsFIM: true,
+        authType: 'bearer',
+        cachingSupported: true,
+    },
+    'glm-5.1': {
+        id: 'glm-5.1',
+        displayName: 'GLM 5.1',
+        endpoint: 'https://api.z.ai/api/paas/v4',
+        apiKeyConfigName: 'aiCoder.glmApiKey',
+        modelId: 'glm-5.1',
+        maxTokens: 8192,
+        contextWindow: 203000,
+        inputPricePer1M: 1.05,
+        outputPricePer1M: 3.50,
+        supportsVision: true,
+        supportsFIM: false,
+        authType: 'jwt',
+        cachingSupported: false,
+    },
+};

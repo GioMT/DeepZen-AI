@@ -7,7 +7,7 @@ import { InlineCompletionProvider } from './completion/InlineCompletionProvider'
 import { ContextGatherer } from './context/ContextGatherer';
 
 export function activate(context: vscode.ExtensionContext) {
-    console.log('AI Coder extension activated');
+    console.log('DeepZen AI extension activated');
 
     // ── Core Services ──────────────────────────────────
     const client = new CloudClient();
@@ -33,7 +33,7 @@ export function activate(context: vscode.ExtensionContext) {
     // ── Status Bar: Model ──────────────────────────────
     const modelBar = vscode.window.createStatusBarItem(vscode.StatusBarAlignment.Right, 100);
     modelBar.text = `$(hubot) ${MODEL_REGISTRY[client.currentModel]?.displayName || client.currentModel}`;
-    modelBar.tooltip = 'AI Coder: Click to switch model';
+    modelBar.tooltip = 'DeepZen AI: Click to switch model';
     modelBar.command = 'aiCoder.switchModel';
     modelBar.show();
     context.subscriptions.push(modelBar);
@@ -45,7 +45,7 @@ export function activate(context: vscode.ExtensionContext) {
     // ── Status Bar: Cost ───────────────────────────────
     const costBar = vscode.window.createStatusBarItem(vscode.StatusBarAlignment.Right, 99);
     costBar.text = '$(pulse) $0.00';
-    costBar.tooltip = 'AI Coder: Session cost estimate';
+    costBar.tooltip = 'DeepZen AI: Session cost estimate';
     costBar.command = 'aiCoder.showCostBreakdown';
     costBar.show();
     context.subscriptions.push(costBar);
@@ -184,5 +184,5 @@ export function activate(context: vscode.ExtensionContext) {
 }
 
 export function deactivate() {
-    console.log('AI Coder deactivated');
+    console.log('DeepZen AI deactivated');
 }

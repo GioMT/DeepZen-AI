@@ -1,4 +1,4 @@
-# 🤖 AI Coder Extension — Complete Setup Guide
+# 🤖 DeepZen AI Extension — Complete Setup Guide
 ### From Zero to Coding with AI (Step by Step)
 
 ---
@@ -22,7 +22,7 @@
 <a id="what-is-this"></a>
 ## 🧐 What Is This?
 
-AI Coder is a **free, open-source extension** for VS Code that adds AI-powered coding assistance.
+DeepZen AI is a **free, open-source extension** for VS Code that adds AI-powered coding assistance.
 
 Think of it like having 3 super-smart coding helpers:
 - **Qwen 3.6** — Your everyday helper (fast and cheap) ⚡
@@ -126,7 +126,7 @@ You need 3 API keys — one for each AI model. **Signing up is FREE.** You only 
 4. After signing in, click your **profile icon** (top right) → **"Settings"**
 5. Click **"API Keys"** in the left menu
 6. Click **"Create API Key"**
-7. Give it a name like "ai-coder"
+7. Give it a name like "deepzen-ai"
 8. **Copy the key** — it looks like: `tg_xxxxxxxxxxxxxxxxxxxxxxxx`
 9. Save it somewhere safe (you'll need it in Step 6)
 
@@ -139,7 +139,7 @@ You need 3 API keys — one for each AI model. **Signing up is FREE.** You only 
 3. Create an account with your email
 4. After signing in, click **"API Keys"** in the left menu
 5. Click **"Create New API Key"**
-6. Give it a name like "ai-coder"
+6. Give it a name like "deepzen-ai"
 7. **Copy the key** — it looks like: `sk-xxxxxxxxxxxxxxxxxxxxxxxx`
 8. Save it somewhere safe
 
@@ -227,14 +227,14 @@ After that, expect to spend **~$10-25/month** depending on how much you code.
 Now let's enter your API keys into the extension:
 
 1. In VS Code, press **Ctrl+,** (comma) to open Settings
-2. In the search bar at the top, type: **AI Coder**
+2. In the search bar at the top, type: **DeepZen AI**
 3. You'll see several settings. Fill in these three:
 
 | Setting | Paste Your Key |
 |---------|---------------|
-| **Ai Coder: Qwen Api Key** | Your Together.ai key (starts with `tg_...`) |
-| **Ai Coder: Deepseek Api Key** | Your DeepSeek key (starts with `sk-...`) |
-| **Ai Coder: Glm Api Key** | Your Zhipu AI key (has a dot: `xxx.yyy`) |
+| **DeepZen AI: Qwen Api Key** | Your Together.ai key (starts with `tg_...`) |
+| **DeepZen AI: Deepseek Api Key** | Your DeepSeek key (starts with `sk-...`) |
+| **DeepZen AI: Glm Api Key** | Your Zhipu AI key (has a dot: `xxx.yyy`) |
 
 4. That's it! Close settings. ✅
 
@@ -317,11 +317,11 @@ Type these at the start of your message:
 1. Select some code in the editor
 2. Right-click
 3. Choose:
-   - **AI Coder: Explain Code** — explains what the code does (auto-sends in chat mode)
-   - **AI Coder: Fix Code** — finds and fixes bugs (auto-sends in agent mode)
-   - **AI Coder: Refactor Code** — improves the code structure (auto-sends in agent mode)
-   - **AI Coder: Generate Tests** — generates unit tests for the current file
-   - **AI Coder: Generate Docs** — generates JSDoc/docstrings for exports
+   - **DeepZen AI: Explain Code** — explains what the code does (auto-sends in chat mode)
+   - **DeepZen AI: Fix Code** — finds and fixes bugs (auto-sends in agent mode)
+   - **DeepZen AI: Refactor Code** — improves the code structure (auto-sends in agent mode)
+   - **DeepZen AI: Generate Tests** — generates unit tests for the current file
+   - **DeepZen AI: Generate Docs** — generates JSDoc/docstrings for exports
 
 ### ⌨️ All Keyboard Shortcuts
 
@@ -384,7 +384,7 @@ Type these at the start of your message:
 
 ### "API error 401"
 - Your API key is wrong or expired
-- Go to Settings (Ctrl+,), search "AI Coder", and re-enter your key
+- Go to Settings (Ctrl+,), search "DeepZen AI", and re-enter your key
 - Make sure you copied the FULL key (no missing characters)
 
 ### "API error 402" or "Insufficient balance"
@@ -422,7 +422,7 @@ Start with simple tasks and gradually try more complex ones as you get comfortab
 **Quick start suggestions:**
 1. Open any code file
 2. Select some code
-3. Right-click → "AI Coder: Explain Code"
+3. Right-click → "DeepZen AI: Explain Code"
 4. Try asking the agent to add a feature or fix a bug
 
 Happy coding! 🚀

@@ -1,4 +1,4 @@
-# AI Coder — VS Code Extension
+# DeepZen AI — VS Code Extension
 
 Production-grade agentic AI coding assistant powered by **Qwen 3.6-27B**, **DeepSeek V4-Pro**, and **GLM 5.1**.
 
@@ -64,7 +64,7 @@ npm run compile
 
 ### 3. Configure
 
-In VS Code Settings (Ctrl+,), search "AI Coder" and set:
+In VS Code Settings (Ctrl+,), search "DeepZen AI" and set:
 - `aiCoder.qwenApiKey` — Together.ai key
 - `aiCoder.deepseekApiKey` — DeepSeek key
 - `aiCoder.glmApiKey` — Zhipu AI key (format: `id.secret`)
@@ -77,7 +77,7 @@ To install permanently:
 ```bash
 npm install -g @vscode/vsce
 vsce package
-code --install-extension ai-coder-1.0.0.vsix
+code --install-extension deepzen-ai-1.0.0.vsix
 ```
 
 ## ⌨️ Keyboard Shortcuts

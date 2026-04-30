@@ -1,6 +1,6 @@
 {
-  "name": "ai-coder",
-  "displayName": "Valk Horizon AI Coder",
+  "name": "deepzen-ai",
+  "displayName": "DeepZen AI",
   "description": "Affordable but competitive Agentic AI coding assistant with Qwen 3.6, DeepSeek V4-Pro, GLM 5.1 — chat, autocomplete, git, testing, and more",
   "version": "1.0.0",
   "publisher": "your-name",
@@ -42,7 +42,7 @@
       "activitybar": [
         {
           "id": "ai-coder-sidebar",
-          "title": "AI Coder",
+          "title": "DeepZen AI",
           "icon": "media/icon.svg"
         }
       ]
@@ -59,56 +59,56 @@
     "commands": [
       {
         "command": "aiCoder.newChat",
-        "title": "AI Coder: New Chat",
+        "title": "DeepZen AI: New Chat",
         "icon": "$(clear-all)"
       },
       {
         "command": "aiCoder.agentTask",
-        "title": "AI Coder: Run Agent Task",
+        "title": "DeepZen AI: Run Agent Task",
         "icon": "$(rocket)"
       },
       {
         "command": "aiCoder.switchModel",
-        "title": "AI Coder: Switch Model",
+        "title": "DeepZen AI: Switch Model",
         "icon": "$(hubot)"
       },
       {
         "command": "aiCoder.explainSelection",
-        "title": "AI Coder: Explain Code"
+        "title": "DeepZen AI: Explain Code"
       },
       {
         "command": "aiCoder.fixSelection",
-        "title": "AI Coder: Fix Code"
+        "title": "DeepZen AI: Fix Code"
       },
       {
         "command": "aiCoder.refactorSelection",
-        "title": "AI Coder: Refactor Code"
+        "title": "DeepZen AI: Refactor Code"
       },
       {
         "command": "aiCoder.generateTests",
-        "title": "AI Coder: Generate Tests"
+        "title": "DeepZen AI: Generate Tests"
       },
       {
         "command": "aiCoder.generateDocs",
-        "title": "AI Coder: Generate Docs"
+        "title": "DeepZen AI: Generate Docs"
       },
       {
         "command": "aiCoder.smartCommit",
-        "title": "AI Coder: Smart Commit (AI message)",
+        "title": "DeepZen AI: Smart Commit (AI message)",
         "icon": "$(git-commit)"
       },
       {
         "command": "aiCoder.createPr",
-        "title": "AI Coder: Create Pull Request",
+        "title": "DeepZen AI: Create Pull Request",
         "icon": "$(git-pull-request)"
       },
       {
         "command": "aiCoder.showCostBreakdown",
-        "title": "AI Coder: Show Cost Breakdown"
+        "title": "DeepZen AI: Show Cost Breakdown"
       },
       {
         "command": "aiCoder.toggleInlineCompletion",
-        "title": "AI Coder: Toggle Autocomplete"
+        "title": "DeepZen AI: Toggle Autocomplete"
       }
     ],
     "menus": {
@@ -177,7 +177,7 @@
       }
     ],
     "configuration": {
-      "title": "AI Coder",
+      "title": "DeepZen AI",
       "properties": {
         "aiCoder.qwenApiKey": {
           "type": "string",

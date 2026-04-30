@@ -264,7 +264,7 @@ export class CloudClient {
 
         if (!key) {
             vscode.window.showWarningMessage(
-                `No API key for ${modelConfig.displayName}. Set it in Settings > AI Coder.`
+                `No API key for ${modelConfig.displayName}. Set it in Settings > DeepZen AI.`
             );
             return '';
         }

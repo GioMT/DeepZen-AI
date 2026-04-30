@@ -1,0 +1,260 @@
+{
+  "name": "ai-coder",
+  "displayName": "Valk Horizon AI Coder",
+  "description": "Affordable but competitive Agentic AI coding assistant with Qwen 3.6, DeepSeek V4-Pro, GLM 5.1 — chat, autocomplete, git, testing, and more",
+  "version": "1.0.0",
+  "publisher": "your-name",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "extensionKind": [
+    "workspace"
+  ],
+  "categories": [
+    "AI",
+    "Programming Languages",
+    "Chat",
+    "Testing",
+    "SCM Providers"
+  ],
+  "keywords": [
+    "ai",
+    "copilot",
+    "autocomplete",
+    "agent",
+    "qwen",
+    "deepseek",
+    "glm",
+    "coding assistant"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "icon": "media/icon.png",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "ai-coder-sidebar",
+          "title": "AI Coder",
+          "icon": "media/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "ai-coder-sidebar": [
+        {
+          "type": "webview",
+          "id": "aiCoderChat",
+          "name": "Chat"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "aiCoder.newChat",
+        "title": "AI Coder: New Chat",
+        "icon": "$(clear-all)"
+      },
+      {
+        "command": "aiCoder.agentTask",
+        "title": "AI Coder: Run Agent Task",
+        "icon": "$(rocket)"
+      },
+      {
+        "command": "aiCoder.switchModel",
+        "title": "AI Coder: Switch Model",
+        "icon": "$(hubot)"
+      },
+      {
+        "command": "aiCoder.explainSelection",
+        "title": "AI Coder: Explain Code"
+      },
+      {
+        "command": "aiCoder.fixSelection",
+        "title": "AI Coder: Fix Code"
+      },
+      {
+        "command": "aiCoder.refactorSelection",
+        "title": "AI Coder: Refactor Code"
+      },
+      {
+        "command": "aiCoder.generateTests",
+        "title": "AI Coder: Generate Tests"
+      },
+      {
+        "command": "aiCoder.generateDocs",
+        "title": "AI Coder: Generate Docs"
+      },
+      {
+        "command": "aiCoder.smartCommit",
+        "title": "AI Coder: Smart Commit (AI message)",
+        "icon": "$(git-commit)"
+      },
+      {
+        "command": "aiCoder.createPr",
+        "title": "AI Coder: Create Pull Request",
+        "icon": "$(git-pull-request)"
+      },
+      {
+        "command": "aiCoder.showCostBreakdown",
+        "title": "AI Coder: Show Cost Breakdown"
+      },
+      {
+        "command": "aiCoder.toggleInlineCompletion",
+        "title": "AI Coder: Toggle Autocomplete"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "aiCoder.explainSelection",
+          "group": "ai-coder@1",
+          "when": "editorHasSelection"
+        },
+        {
+          "command": "aiCoder.fixSelection",
+          "group": "ai-coder@2",
+          "when": "editorHasSelection"
+        },
+        {
+          "command": "aiCoder.refactorSelection",
+          "group": "ai-coder@3",
+          "when": "editorHasSelection"
+        },
+        {
+          "command": "aiCoder.generateTests",
+          "group": "ai-coder@4"
+        },
+        {
+          "command": "aiCoder.generateDocs",
+          "group": "ai-coder@5"
+        }
+      ],
+      "scm/title": [
+        {
+          "command": "aiCoder.smartCommit",
+          "group": "navigation"
+        }
+      ]
+    },
+    "keybindings": [
+      {
+        "command": "aiCoder.agentTask",
+        "key": "ctrl+shift+a",
+        "mac": "cmd+shift+a"
+      },
+      {
+        "command": "aiCoder.switchModel",
+        "key": "ctrl+shift+m",
+        "mac": "cmd+shift+m"
+      },
+      {
+        "command": "aiCoder.newChat",
+        "key": "ctrl+shift+n",
+        "mac": "cmd+shift+n"
+      },
+      {
+        "command": "aiCoder.smartCommit",
+        "key": "ctrl+shift+g",
+        "mac": "cmd+shift+g"
+      },
+      {
+        "command": "aiCoder.generateTests",
+        "key": "ctrl+shift+t",
+        "mac": "cmd+shift+t"
+      },
+      {
+        "command": "aiCoder.toggleInlineCompletion",
+        "key": "ctrl+shift+i",
+        "mac": "cmd+shift+i"
+      }
+    ],
+    "configuration": {
+      "title": "AI Coder",
+      "properties": {
+        "aiCoder.qwenApiKey": {
+          "type": "string",
+          "default": "",
+          "description": "API key for Qwen 3.6 (Together.ai)",
+          "order": 1
+        },
+        "aiCoder.deepseekApiKey": {
+          "type": "string",
+          "default": "",
+          "description": "API key for DeepSeek V4-Pro",
+          "order": 2
+        },
+        "aiCoder.glmApiKey": {
+          "type": "string",
+          "default": "",
+          "description": "API key for GLM 5.1 (Zhipu AI). Format: id.secret",
+          "order": 3
+        },
+        "aiCoder.defaultModel": {
+          "type": "string",
+          "enum": [
+            "qwen-3.6-27b",
+            "deepseek-v4-pro",
+            "glm-5.1"
+          ],
+          "default": "qwen-3.6-27b",
+          "description": "Default model for chat",
+          "order": 4
+        },
+        "aiCoder.smartRouting": {
+          "type": "boolean",
+          "default": true,
+          "description": "Auto-route tasks to the best model based on complexity",
+          "order": 5
+        },
+        "aiCoder.confirmAgentActions": {
+          "type": "boolean",
+          "default": true,
+          "description": "Ask for confirmation before agent edits files or runs commands",
+          "order": 6
+        },
+        "aiCoder.inlineCompletionEnabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable Copilot-style inline code completions",
+          "order": 7
+        },
+        "aiCoder.autoContextInjection": {
+          "type": "boolean",
+          "default": true,
+          "description": "Automatically include current file, diagnostics, and git diff in AI prompts",
+          "order": 8
+        },
+        "aiCoder.maxMonthlyBudget": {
+          "type": "number",
+          "default": 30,
+          "description": "Monthly budget limit in USD. Shows warning when approaching limit.",
+          "order": 9
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "eslint src --ext ts",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.85.0",
+    "@vscode/vsce": "^2.22.0",
+    "eslint": "^8.50.0",
+    "highlight.js": "^11.9.0",
+    "marked": "^4.3.0",
+    "typescript": "^5.3.0"
+  }
+}
